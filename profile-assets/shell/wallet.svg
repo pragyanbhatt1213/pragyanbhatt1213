@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="SentryWallet — Wallet access and account recovery">
+<title>SentryWallet — Wallet access and account recovery</title>
+<rect x="0" y="0" width="900" height="56" rx="0" fill="#0d1117"/>
+<path d="M46 0V28M46 28h21" fill="none" stroke="#43656a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="85" y="35" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="19" font-weight="600" fill="#91beff" text-anchor="start" letter-spacing="-0.5">SentryWallet</text>
+<text x="422" y="35" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="17.8" font-weight="400" fill="#bdcdd1" text-anchor="start" letter-spacing="0">Wallet access and account recovery</text>
+<g transform="translate(861 34) scale(0.89)">
+<path d="M-13 0 0-13M-12-13H0V-1" fill="none" stroke="#91beff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</svg>

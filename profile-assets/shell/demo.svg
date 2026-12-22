@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="Try TenderAudit on a sample bid">
+<title>Try TenderAudit on a sample bid</title>
+<rect x="0" y="0" width="900" height="64" rx="0" fill="#0d1117"/>
+<text x="36" y="39" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="24" font-weight="700" fill="#67e9bb" text-anchor="start" letter-spacing="0">❯</text>
+<text x="69" y="39" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="20" font-weight="400" fill="#67e9bb" text-anchor="start" letter-spacing="0">./demo tenderaudit</text>
+<text x="838" y="39" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="18" font-weight="400" fill="#67e9bb" text-anchor="end" letter-spacing="0">Open the sample bid</text>
+<g transform="translate(861 38) scale(0.89)">
+<path d="M-13 0 0-13M-12-13H0V-1" fill="none" stroke="#67e9bb" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</svg>

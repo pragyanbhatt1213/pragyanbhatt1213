@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="65" viewBox="0 0 400 65" role="img" aria-label="Watch My Contributions Get Eaten">
+<title>Watch My Contributions Get Eaten</title>
+<rect x="0" y="0" width="400" height="65" rx="0" fill="#0d1117"/>
+<text x="16" y="42" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="18" font-weight="700" fill="#67e9bb" text-anchor="start" letter-spacing="0">❯</text>
+<text x="39" y="42" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="18" font-weight="600" fill="#def1ee" text-anchor="start" letter-spacing="-0.5">./snake --contributions</text>
+</svg>

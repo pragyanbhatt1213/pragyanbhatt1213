@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="54" viewBox="0 0 134 54" role="img" aria-label="Email">
+<title>Email</title>
+<rect x="0" y="0" width="134" height="54" rx="0" fill="#0d1117"/>
+<path d="M0 1H134" fill="none" stroke="#273941" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(31.5 19) scale(0.7)">
+<path d="M2 4H22V20H2ZM2 5L12 13L22 5" fill="none" stroke="#67e9bb" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="54.5" y="33" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="14" font-weight="500" fill="#67e9bb" text-anchor="start" letter-spacing="0">Email</text>
+</svg>

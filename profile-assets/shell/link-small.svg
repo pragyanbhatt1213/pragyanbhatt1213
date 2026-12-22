@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="126" viewBox="0 0 400 126" role="img" aria-label="LinkForge — Go · Redis · PostgreSQL. Caches short links in Redis and logs clicks asynchronously.">
+<title>LinkForge — Go · Redis · PostgreSQL. Caches short links in Redis and logs clicks asynchronously.</title>
+<rect x="0" y="0" width="400" height="126" rx="0" fill="#0d1117"/>
+<path d="M20 0V126M20 25h12" fill="none" stroke="#43656a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="42" y="31" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="20" font-weight="700" fill="#91beff" text-anchor="start" letter-spacing="-0.6">LinkForge/</text>
+<g transform="translate(381 28) scale(0.92)">
+<path d="M-13 0 0-13M-12-13H0V-1" fill="none" stroke="#91beff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="42" y="54" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="14.3" font-weight="400" fill="#67e9bb" text-anchor="start" letter-spacing="0">Go · Redis · PostgreSQL</text>
+<text x="42" y="83" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="15.4" font-weight="400" fill="#bdcdd1" text-anchor="start" letter-spacing="0">Caches short links in Redis and</text>
+<text x="42" y="104" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="15.4" font-weight="400" fill="#bdcdd1" text-anchor="start" letter-spacing="0">logs clicks asynchronously.</text>
+</svg>

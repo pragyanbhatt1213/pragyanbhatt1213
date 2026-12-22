@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="76" viewBox="0 0 300 76" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<rect x="0" y="0" width="300" height="76" rx="0" fill="#0d1117"/>
+<path d="M0 1H300" fill="none" stroke="#273941" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(70.5 26) scale(0.98)">
+<path d="M3 3H21V21H3ZM7 10V17M7 7V7.3M11 17V10M11 13Q17 6 17 14V17" fill="none" stroke="#67e9bb" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="106.5" y="45" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="20" font-weight="500" fill="#67e9bb" text-anchor="start" letter-spacing="0">LinkedIn</text>
+<g transform="translate(225.5 44) scale(0.84)">
+<path d="M-13 0 0-13M-12-13H0V-1" fill="none" stroke="#67e9bb" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</svg>

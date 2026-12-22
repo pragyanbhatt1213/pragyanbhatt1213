@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="85" viewBox="0 0 400 85" role="img" aria-label="Currently writing parsers in Rust and studying data structures.">
+<title>Currently writing parsers in Rust and studying data structures.</title>
+<rect x="0" y="0" width="400" height="85" rx="0" fill="#0d1117"/>
+<text x="16" y="32" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="18" font-weight="700" fill="#67e9bb" text-anchor="start" letter-spacing="0">❯</text>
+<text x="39" y="32" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="18" font-weight="600" fill="#def1ee" text-anchor="start" letter-spacing="-0.5">cat ~/now</text>
+<text x="39" y="61" font-family="Consolas, Liberation Mono, Menlo, monospace" font-size="16" font-weight="400" fill="#bdcdd1" text-anchor="start" letter-spacing="0">Writing parsers in Rust.</text>
+</svg>
